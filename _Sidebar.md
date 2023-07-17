@@ -1,6 +1,6 @@
 <h1> 🧵 Thread </h1>
     <ul>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> Thread</a> </li>
+        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki/Thread"> Thread</a> </li>
     </ul>
 
 <h1> 🤡 Test2 </h1>
