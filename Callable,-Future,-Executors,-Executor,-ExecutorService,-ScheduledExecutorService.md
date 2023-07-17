@@ -48,7 +48,7 @@ public interface Future<V> {
 
 ## Executors, Executor, ExecutorService, ScheduledExecutorService
 
-![스크린샷 2023-07-17 오전 11.29.00.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1c2d3c8d-b016-442c-8a6f-35bc22275970/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.29.00.png)
+<img width="483" alt="스크린샷 2023-07-17 오전 11 29 00" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/7fad7575-8280-4418-9d27-2133bbecca7a">
 
 ### Executor 인터페이스
 
