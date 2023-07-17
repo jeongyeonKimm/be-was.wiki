@@ -44,7 +44,13 @@ JDK 21부터 loom - fiber 적용됨 ⇒ thread보다 가벼움
 * 스레드 그룹: 서로 관련 있는 스레드를 하나의 그룹으로 묶어 다루기 위한 장치
 3. 스레드를 JVM이 실행시킴
 > 
+---
 
+- 주요 기능
+    - sleep
+    - interrupt
+    - join
+---
 ```java
 public class Sample extends Thread {
     int seq;
