@@ -1,7 +1,5 @@
 # Concurrent
 
-# Concurrent
-
 ## java.util.concurrent
 
 Java 5에서 추가된 패키지로, 동기화가 필요한 상황에서 사용할 수 있는 다양한 유틸리티 클래스 제공
@@ -69,8 +67,8 @@ public interface Lock {
     - 현재 Lock 인스턴스와 연결된 Condition 객체 반환
 
 <aside>
-💡 Synchronized vs. Lock
-* **fairness(공정성)**: 모든 스레드가 자신의 작업을 수행할 기회를 공평하게 갖는 것
+💡 Synchronized vs. Lock<br />
+* <b>fairness(공정성)</b>: 모든 스레드가 자신의 작업을 수행할 기회를 공평하게 갖는 것
 
 - Synchronized는 공정성 지원 X
 - ReentrantLock은 공정/불공정 설정 가능
