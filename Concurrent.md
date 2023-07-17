@@ -68,6 +68,7 @@ public interface Lock {
 
 <aside>
 💡 Synchronized vs. Lock<br />
+
 * <b>fairness(공정성)</b>: 모든 스레드가 자신의 작업을 수행할 기회를 공평하게 갖는 것
 
 - Synchronized는 공정성 지원 X
@@ -90,7 +91,7 @@ public interface Lock {
 
 하나 이상의 스레드가 다른 스레드에서 수행되는 작업들이 완료될 때까지 대기할 수 있도록 하는 동기화 장치
 
-![스크린샷 2023-07-17 오후 5.40.33.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/99d27fcf-3f0b-4510-bd51-4f1342ad3613/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.40.33.png)
+<img width="416" alt="스크린샷 2023-07-17 오후 5 40 33" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/d86a2e1a-b0b1-4cf9-bed6-5cb0e1753f3f">
 
 1. 생성할 때 1 이상의 count를 인자로 받음
 2. await()를 호출한 스레드는 대기 상태에 들어감
