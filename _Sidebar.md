@@ -1,11 +1,6 @@
-<h1> 🦷 Test1 </h1>
+<h1> 🧵 Thread </h1>
     <ul>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> 🦗 테스트1</a> </li>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> 🍺 테스트2</a> </li>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wikit"> 🪖 테스트3</a> </li>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> 🐜 테스트4</a> </li>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> 🌚 테스트5</a> </li>
-        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> 🌊 테스트6</a> </li>
+        <li><a href="https://github.com/jeongyeonKimm/be-was/wiki"> Thread</a> </li>
     </ul>
 
 <h1> 🤡 Test2 </h1>
