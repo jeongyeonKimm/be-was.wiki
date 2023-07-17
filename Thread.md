@@ -1,6 +1,6 @@
 # 쓰레드(Thread)
 
-<img width="900" alt="스크린샷 2023-07-17 오전 11 07 44" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/6a0c6c0a-e99e-4ae3-b40b-8aa911322056">
+<img width="850" alt="스크린샷 2023-07-17 오전 11 07 44" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/6a0c6c0a-e99e-4ae3-b40b-8aa911322056">
 
 ### 프로세스(process)
 
