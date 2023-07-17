@@ -1,6 +1,6 @@
 # 쓰레드(Thread)
 
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f510b822-96a1-4528-95f6-a2fc94b4d416/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.07.44.png">
+<img href="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f510b822-96a1-4528-95f6-a2fc94b4d416/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.07.44.png">
 
 ### 프로세스(process)
 
@@ -216,7 +216,7 @@ public class Sample implements Runnable {
 
 ### 스레드 상태
 
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a34bb514-0358-41e1-81c1-043b7df40de6/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_10.50.42.png">
+<img href="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a34bb514-0358-41e1-81c1-043b7df40de6/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_10.50.42.png">
 
 - `New`
 - `Runnable`
