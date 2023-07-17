@@ -37,7 +37,7 @@ JDK 21부터 loom - fiber 적용됨 ⇒ thread보다 가벼움
 
 ---
 
-> Thread는 start 실행 시 내부적으로 run 메소드가 실행됨
+> Thread는 start 실행 시 내부적으로 run 메소드가 실행됨<br />
 **<start 실행 과정>**
 1. 스레드가 실행 가능한 지 검사
 2. 스레드를 쓰레드 그룹에 추가
