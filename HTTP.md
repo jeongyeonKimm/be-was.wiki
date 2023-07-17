@@ -18,7 +18,7 @@ HTML 뿐만 아니라 Plain text로 부터 JSON 데이터 및 XML과 같은 형�
 - HTTP는 연결 상태를 유지하지 않는 비연결성 프로토콜(이러한 단점 해결을 위해 Cookie와 Session 등장)
 - HTTP는 연결을 유지하지 않는 프로토콜이기 때문에 요청/응답 방식으로 동작
 
-![스크린샷 2023-07-14 오전 11.03.16.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fe1f9506-472f-412c-9ef9-61d548e416fa/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-14_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.03.16.png)
+<img width="733" alt="스크린샷 2023-07-14 오전 11 03 16" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/b9bce988-02fa-4a60-99f5-67fb31ece917">
 
 ### Request(요청)
 
@@ -30,7 +30,7 @@ HTML 뿐만 아니라 Plain text로 부터 JSON 데이터 및 XML과 같은 형�
     - `DELETE`: 자료의 삭제를 요청할 때
 - 구조
     
-    ![스크린샷 2023-07-14 오전 11.20.14.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ffda8d80-28c8-4bc4-b5c0-080ca392ccf4/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-14_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.20.14.png)
+  <img width="767" alt="스크린샷 2023-07-14 오전 11 20 14" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/190682b6-41ec-40e7-90f8-ae1231098b3b">
     
     - `start line(시작줄)`
         - HTTP Method
@@ -51,9 +51,9 @@ HTML 뿐만 아니라 Plain text로 부터 JSON 데이터 및 XML과 같은 형�
         - Accept-Encoding: 클라이언트 자신이 원하는 문자 인코딩 방식
         - Accept-Language: 클라이언트 자신이 원하는 가능한 언어
         
-        ![스크린샷 2023-07-14 오전 11.40.32.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/274b43a3-3a1f-459d-a659-8d1ae8bf0da0/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-14_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.40.32.png)
-        
-        ![스크린샷 2023-07-14 오전 11.26.52.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5539e2a0-3aba-4400-a07f-8712de8644a9/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-14_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.26.52.png)
+        <img width="844" alt="스크린샷 2023-07-14 오전 11 26 52" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/6666ccb9-391b-4ffe-82f4-f84b84829e03">
+
+        <img width="512" alt="스크린샷 2023-07-14 오전 11 40 32" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/aa16abbb-8b0e-4497-aa15-0866a2c5f312">
         
     - `body(본문)`
         - 헤더와 한 줄 간격(Blank line)이 있음
@@ -78,7 +78,7 @@ HTML 뿐만 아니라 Plain text로 부터 JSON 데이터 및 XML과 같은 형�
     - 5XX (서버 오류): 서버가 유효한 요청을 명백하게 수행하지 못함
 - 구조
     
-    ![스크린샷 2023-07-14 오전 11.46.33.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cb19b59a-ef93-420f-aeec-f35f0e87c40a/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-14_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.46.33.png)
+    <img width="771" alt="스크린샷 2023-07-14 오전 11 46 33" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/4e46bc17-88ef-41a6-a52c-130389c7c8c1">
     
     - `status line`
         - HTTP version
@@ -93,7 +93,7 @@ HTML 뿐만 아니라 Plain text로 부터 JSON 데이터 및 XML과 같은 형�
         - Retry-After: Uer Agent가 다음 요청을 하기까지 기다려야 하는 시간
         - Set-Cookie: 서버에서 클라이언트로 쿠키 전달
         
-        ![스크린샷 2023-07-14 오전 11.51.37.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5e806297-4049-48e9-ace2-219a332d8c61/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-14_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.51.37.png)
+        <img width="810" alt="스크린샷 2023-07-14 오전 11 51 37" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/66ff073b-5bdc-4954-9808-ad7a041f8644">
         
     - `body`
         - 요청한 데이터를 담음
@@ -171,4 +171,4 @@ HTML 뿐만 아니라 Plain text로 부터 JSON 데이터 및 XML과 같은 형�
     - 예비 요청 (Preflight): 본 요청 전 안전한지 확인
     - 서버의 지원 가능한 HTTP 메서드와 출처를 응답 받아 CORS 정책 검ㅅ
 
-![스크린샷 2023-07-17 오후 11.01.07.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bbf691f5-4590-44df-be5e-fe69980fcf2a/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.01.07.png)
+<img width="642" alt="스크린샷 2023-07-17 오후 11 01 07" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/e9401aa9-5203-4d9e-ba39-6e80d467a1a4">
