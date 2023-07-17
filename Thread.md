@@ -1,6 +1,6 @@
 # 쓰레드(Thread)
 
-<img href="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f510b822-96a1-4528-95f6-a2fc94b4d416/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.07.44.png">
+<img width="919" alt="스크린샷 2023-07-17 오전 11 07 44" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/6a0c6c0a-e99e-4ae3-b40b-8aa911322056">
 
 ### 프로세스(process)
 
@@ -216,7 +216,7 @@ public class Sample implements Runnable {
 
 ### 스레드 상태
 
-<img href="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a34bb514-0358-41e1-81c1-043b7df40de6/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-07-17_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_10.50.42.png">
+<img width="555" alt="스크린샷 2023-07-17 오전 10 50 42" src="https://github.com/jeongyeonKimm/be-was/assets/97280492/f949a4f5-c9de-4516-be43-5906dee79160">
 
 - `New`
 - `Runnable`
